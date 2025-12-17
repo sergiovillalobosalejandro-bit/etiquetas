@@ -1,0 +1,212 @@
+📄 Estructura del documento
+<!DOCTYPE html>
+
+Declara HTML5.
+
+Evita modo quirks del navegador.
+
+<html lang="en">
+
+Raíz del documento.
+
+lang="en" mejora accesibilidad y SEO (lectores de pantalla).
+
+<head>
+
+Contiene metadatos, no contenido visible.
+
+Dentro usas:
+
+<meta charset="UTF-8">
+
+Permite caracteres especiales (acentos, símbolos).
+
+<meta name="viewport">
+
+Controla el responsive en móviles.
+
+<title>
+
+Título de la pestaña / buscadores.
+
+<link rel="stylesheet">
+
+Conecta el CSS externo.
+
+<link rel="preconnect">
+
+Optimización de carga de fuentes (performance).
+
+<link href="https://fonts.googleapis.com">
+
+Importa fuentes externas (Google Fonts).
+
+<style>
+
+CSS interno solo para iconos (uso aceptable).
+
+Evita repetir reglas en styles.css.
+
+🧭 Navegación y encabezado
+<header>
+
+Encabezado principal del sitio.
+
+Contiene la navegación.
+
+<nav>
+
+Área de navegación semántica.
+
+Los lectores de pantalla la reconocen como menú.
+
+<ul>
+
+Lista no ordenada para navegación.
+
+Correcto para menús.
+
+<li>
+
+Cada ítem del menú.
+
+<a>
+
+Enlaces de navegación.
+
+Bien usado con:
+
+href
+
+aria-label
+
+target="_blank" + rel="noopener noreferrer" (seguridad)
+
+<span>
+
+Contenedor inline, sin semántica.
+
+Usado para:
+
+Iconos
+
+Texto auxiliar
+
+Correcto (no debe usarse para estructura).
+
+🧱 Contenido principal
+<main>
+
+Contenido principal del documento.
+
+Solo debe existir uno (correcto).
+
+<section>
+
+Divide el contenido en bloques temáticos.
+
+Usado para:
+
+About me
+
+Projects
+
+Contact
+
+Correcto porque:
+
+Cada sección tiene encabezados (h1, h2, h3).
+
+<div>
+
+Contenedor sin semántica.
+
+Usado solo para:
+
+Layout
+
+Grid
+
+Flex
+
+Buen uso (no abusivo para contenido).
+
+🧠 Encabezados (jerarquía correcta)
+<h1>
+
+Título principal del sitio.
+
+Solo uno: correcto.
+
+<h2>
+
+Títulos de sección (Projects, Contact me).
+
+<h3>
+
+Subtítulos dentro de una sección.
+
+<h6>
+
+Título menor (footer).
+
+Aceptable cuando la jerarquía ya está avanzada.
+
+✔️ Jerarquía bien respetada (esto suma muchos puntos).
+
+📝 Texto
+<p>
+
+Párrafos de texto descriptivo.
+
+Uso correcto.
+
+🖼️ Imágenes y media
+<img>
+
+Muestra imágenes.
+
+Siempre con alt → accesibilidad correcta.
+
+🧩 Componentes interactivos
+role="grid"
+
+Define una cuadrícula accesible.
+
+Útil cuando el layout no es una tabla.
+
+role="article"
+
+Indica contenido independiente.
+
+Bien usado en tarjetas de proyecto.
+
+role="gridcell"
+
+Celdas dentro de un grid accesible.
+
+✔️ Esto es nivel avanzado, muy bien aplicado.
+
+📇 Listas de contenido
+<ul class="contact-options">
+
+Lista de opciones de contacto.
+
+Correcta semánticamente.
+
+🔚 Footer
+<footer>
+
+Pie de página.
+
+Contiene:
+
+Copyright
+
+Enlaces sociales
+
+<section> dentro del footer
+
+Agrupa contenido relacionado (socials).
+
+Correcto.

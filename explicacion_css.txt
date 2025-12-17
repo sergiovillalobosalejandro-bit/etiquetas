@@ -1,0 +1,165 @@
+
+EXPLICACIÓN COMPLETA DEL ARCHIVO CSS
+
+================================
+1. RESET GLOBAL (*)
+================================
+El selector universal (*) elimina los estilos por defecto del navegador para garantizar
+consistencia visual entre distintos navegadores.
+
+- border, outline: 0 → elimina bordes y outlines automáticos.
+- box-sizing: border-box → hace que padding y border se incluyan en el tamaño total.
+- padding y margin: 0 → elimina espacios por defecto.
+- background: transparent → fondo transparente por defecto.
+- list-style: none → elimina viñetas en listas.
+- text-decoration: none → elimina subrayados en enlaces.
+
+================================
+2. VARIABLES CSS (:root)
+================================
+Define variables reutilizables para mantener coherencia y facilitar cambios globales.
+
+-- Tipografías:
+--font-primary → fuente principal (Inter)
+--font-branch → fuente decorativa (Playball)
+
+-- Colores:
+--color-red → color para errores
+--bg-color-default → fondo principal claro
+--bg-color-elevated → fondos elevados (cards, botones)
+--bg-color-negative-default → fondo oscuro
+--txt-primary / secondary → colores de texto
+--txt-negative-primary → texto en fondos oscuros
+
+================================
+3. CONFIGURACIÓN GLOBAL (html, body)
+================================
+html:
+- font-size: 16px → base de rem
+- scroll-behavior: smooth → scroll suave
+
+body:
+- min-height: 100dvh → ocupa toda la pantalla
+- display: flex / flex-direction: column → layout vertical
+- overflow-x: hidden → evita scroll horizontal
+
+================================
+4. TIPOGRAFÍAS Y TEXTO
+================================
+.font-branch:
+- Aplica fuente Playball
+- mix-blend-mode: difference → contraste automático con fondo
+
+.clases .co:
+- Texto con degradado usando background-clip
+- color: transparent → permite ver el fondo
+
+================================
+5. BOTONES (.btn)
+================================
+Sistema reutilizable de botones:
+- display: flex → centra contenido
+- border-radius grande → estilo redondeado
+- transition → animaciones suaves
+- :hover → resalta borde
+- :active → efecto de presión
+
+================================
+6. HEADER / NAV
+================================
+Header fijo con efecto glassmorphism:
+- position: fixed
+- backdrop-filter: blur
+- border-radius alto
+- mix-blend-mode para contraste
+
+El nav usa flexbox para distribuir los links uniformemente.
+
+================================
+7. SECCIONES PRINCIPALES (.section)
+================================
+Cada sección:
+- Ocupa toda la pantalla
+- Usa variables CSS para padding
+- Compatible con scroll-snap
+
+.section_layout:
+- Centra contenido
+- Flex vertical
+- Altura mínima calculada
+
+================================
+8. ANIMACIONES
+================================
+@keyframes flotate:
+- Movimiento vertical suave
+- Sombras dinámicas
+- Usado en indicadores de scroll
+
+================================
+9. GRID DE PROYECTOS
+================================
+.projects_layout:
+- display: grid
+- 3 columnas
+- grid-auto-flow: dense
+
+Uso de nth-child para destacar proyectos grandes.
+
+================================
+10. TARJETAS DE PROYECTOS
+================================
+.project_card:
+- Flexbox
+- Bordes dobles
+- Hover con zoom en imagen
+
+.external:
+- Card especial para enlaces externos
+
+================================
+11. CONTACTO
+================================
+.contact-options:
+- Grid de 2 columnas
+- Último elemento ocupa todo el ancho
+
+================================
+12. FOOTER
+================================
+Footer oscuro:
+- Flexbox
+- Secciones verticales
+- Botones a ancho completo
+
+================================
+13. FORMULARIOS
+================================
+Validación visual:
+- :invalid → borde rojo
+- :valid → fondo verde
+- Inputs con transiciones suaves
+
+================================
+14. RESPONSIVE DESIGN
+================================
+@media (max-width: 768px):
+- Header pasa abajo
+- Grid se vuelve columna
+- Footer vertical
+
+@media (max-width: 544px):
+- Oculta texto del nav
+- Botones ocupan 100%
+- Tipografía más grande en teléfono
+
+================================
+RESUMEN
+================================
+Este CSS implementa:
+- Variables CSS
+- Flexbox y Grid
+- Diseño responsive
+- Animaciones
+- Buenas prácticas modernas
+- Reutilización y escalabilidad
